@@ -1,5 +1,5 @@
 Welcome to the average-channel-enjoyer-bot wiki!
 
 
-![Processes](drawio/Processes.svb)
-![Session](drawio/Session.svb)
+![Processes](drawio/Processes.svg)
+![Session](drawio/Session.svg)
