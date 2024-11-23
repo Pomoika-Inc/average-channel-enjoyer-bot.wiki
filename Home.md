@@ -5,4 +5,6 @@ Welcome to the average-channel-enjoyer-bot wiki!
 
 ![Session](drawio/Session.svg)
 
-![Blockchain](drawio/Blockchain.svg)
+![Mint logic](drawio/blockchain/Mint.svg)
+
+![Manufactory logic](drawio/blockchain/Manufactory.svg)
